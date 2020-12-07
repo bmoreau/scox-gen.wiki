@@ -1,1 +1,1 @@
-Welcome to the scox-gen wiki!
+## Welcome to the scox-gen wiki!
